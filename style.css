@@ -16,7 +16,7 @@ h2{font-size:2.1rem}h2 .psi{color:var(--co);margin-right:6px;display:inline-bloc
 .blob{position:absolute;z-index:0;filter:blur(2px);opacity:.55;animation:morph 12s ease-in-out infinite alternate}
 @keyframes morph{0%{border-radius:60% 40% 30% 70%/60% 30% 70% 40%}100%{border-radius:30% 60% 70% 40%/50% 60% 30% 60%;transform:translate(20px,-20px) rotate(30deg)}}
 #hero{min-height:0;padding:6px 0 10px;display:grid;grid-template-columns:1.25fr 1fr;gap:30px;align-items:center}
-#hero>*{position:relative;z-index:1}
+#hero>*:not(.blob){position:relative;z-index:1}
 .hi{font-size:clamp(2.3rem,6vw,3.9rem);font-weight:900;color:var(--ink)}
 .grad{background:linear-gradient(90deg,var(--v),var(--co),var(--y),var(--t),var(--v));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
 @keyframes flow{to{background-position:300% 0}}
@@ -79,3 +79,13 @@ footer{margin-top:70px;padding:30px 20px;text-align:center;color:#fff;background
 .pn{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:14px;border-top:2px dashed var(--line)}
 .pn a{font-weight:800;text-decoration:none}
 a.card{display:block;text-decoration:none;color:inherit}
+
+.avatar img{width:100%;height:100%;object-fit:cover;object-position:50% 14%;display:block}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px;margin:26px 0 10px;align-items:start;position:relative;z-index:1}
+.pol{margin:0;background:#fff;padding:10px 10px 14px;border:2px solid var(--line);border-radius:16px;box-shadow:0 10px 0 var(--line);transform:rotate(var(--r,0deg))}
+.pol.on{transition:transform .3s,opacity .7s}.pol:hover{transform:rotate(0) scale(1.05)}
+.pol img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block}
+.pol span{display:block;text-align:center;font-weight:800;color:var(--v);margin-top:8px}
+.phead>*:not(.blob):not(.mascot){position:relative;z-index:1}
+.mascot{position:absolute;right:0;top:6px;width:150px;border-radius:24px;border:4px solid #fff;box-shadow:0 10px 0 var(--line);transform:rotate(5deg);animation:bob 4s ease-in-out infinite;z-index:1}
+@media(max-width:760px){.mascot{display:none}}
