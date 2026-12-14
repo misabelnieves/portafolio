@@ -3,92 +3,103 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0e1020">
+<meta name="theme-color" content="#7c5cff">
 <meta name="description" content="Portafolio digital de María Isabel Nieves Solís, psicóloga y futura orientadora educativa">
 <title>Marisa Nieves · Portafolio digital</title>
 <style>
-:root{--bg:#0e1020;--v:#8b5cf6;--c:#22d3ee;--p:#f472b6;--ink:#eef0ff;--mut:#a5abd0;--glass:#ffffff0f;--line:#ffffff1f}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:radial-gradient(1200px 600px at 10% -10%,#2a1b5e55,transparent),radial-gradient(900px 500px at 100% 20%,#0b4a6655,transparent),var(--bg);overflow-x:hidden}
-a{color:var(--c)}h1,h2,h3{line-height:1.2;margin:.3em 0}
-#bar{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--c),var(--v),var(--p));z-index:50}
-header{position:sticky;top:0;z-index:40;background:#0e1020cc;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav{max-width:1050px;margin:auto;padding:12px 20px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
-nav b{margin-right:auto;background:linear-gradient(90deg,var(--c),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent;font-size:1.1rem}
-nav a{color:var(--ink);text-decoration:none;font-size:.93rem;padding:6px 12px;border-radius:99px;transition:.25s}
-nav a:hover{background:var(--glass);box-shadow:0 0 0 1px var(--v) inset}
+:root{--bg:#fff9f2;--ink:#2b2350;--mut:#6b6590;--v:#7c5cff;--t:#14b8a6;--co:#ff6b8b;--y:#ffc94d;--line:#eadff9}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:radial-gradient(#eadff9 1.5px,transparent 1.5px) 0 0/28px 28px,var(--bg);overflow-x:hidden}
+a{color:var(--v)}h1,h2,h3{line-height:1.2;margin:.3em 0}
+#bar{position:fixed;top:0;left:0;height:5px;width:0;background:linear-gradient(90deg,var(--t),var(--v),var(--co),var(--y));z-index:60}
+header{position:sticky;top:10px;z-index:50;padding:0 12px}
+nav{max-width:1050px;margin:auto;padding:8px 14px;display:flex;gap:4px;align-items:center;flex-wrap:wrap;background:#fffffff0;border:2px solid var(--line);border-radius:999px;box-shadow:0 8px 30px #7c5cff22;backdrop-filter:blur(8px)}
+nav b{margin-right:auto;color:var(--v);font-size:1.1rem}
+nav a{color:var(--ink);text-decoration:none;font-size:.9rem;padding:6px 12px;border-radius:99px;transition:.25s;font-weight:600}
+nav a:hover{background:var(--v);color:#fff;transform:translateY(-2px)}
 main{max-width:1050px;margin:auto;padding:0 20px;position:relative}
-section{padding:70px 0 10px}
-h2{font-size:2rem;display:inline-block;background:linear-gradient(90deg,var(--c),var(--v),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent}
+section{padding:70px 0 6px;position:relative}
+h2{font-size:2.1rem}h2 .psi{color:var(--co);margin-right:6px;display:inline-block;animation:wob 3s ease-in-out infinite}
+@keyframes wob{50%{transform:rotate(14deg) scale(1.15)}}
 .sub{color:var(--mut);margin-top:0}
-#hero{min-height:88vh;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center;position:relative}
-#net{position:absolute;inset:-40px -20px 0;width:calc(100% + 40px);height:100%;z-index:0;opacity:.7;pointer-events:none}
+.blob{position:absolute;z-index:0;filter:blur(2px);opacity:.55;animation:morph 12s ease-in-out infinite alternate}
+@keyframes morph{0%{border-radius:60% 40% 30% 70%/60% 30% 70% 40%}100%{border-radius:30% 60% 70% 40%/50% 60% 30% 60%;transform:translate(20px,-20px) rotate(30deg)}}
+#hero{min-height:86vh;display:grid;grid-template-columns:1.25fr 1fr;gap:30px;align-items:center}
 #hero>*{position:relative;z-index:1}
-.hi{font-size:clamp(2.2rem,6vw,3.8rem);font-weight:800}
-.grad{background:linear-gradient(90deg,var(--c),var(--v),var(--p),var(--c));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+.hi{font-size:clamp(2.3rem,6vw,3.9rem);font-weight:900;color:var(--ink)}
+.grad{background:linear-gradient(90deg,var(--v),var(--co),var(--y),var(--t),var(--v));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
 @keyframes flow{to{background-position:300% 0}}
-.typed{font-size:1.3rem;color:var(--c);min-height:1.9em;font-weight:600}
-.typed:after{content:"▍";animation:blink 1s steps(2) infinite;color:var(--p)}
-@keyframes blink{50%{opacity:0}}
-.btn{display:inline-block;margin:8px 10px 0 0;padding:12px 22px;border-radius:14px;background:linear-gradient(135deg,var(--v),var(--p));color:#fff;text-decoration:none;font-weight:700;box-shadow:0 8px 28px #8b5cf655;transition:.25s}
-.btn:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 14px 34px #f472b666}
-.btn.o{background:transparent;border:2px solid var(--c);box-shadow:none;color:var(--c)}
-.avatar{position:relative;width:min(340px,80vw);aspect-ratio:1;justify-self:center}
-.avatar .ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,var(--c),var(--v),var(--p),var(--c));animation:spin 8s linear infinite;filter:blur(2px)}
-.avatar .in{position:absolute;inset:7px;border-radius:50%;background:radial-gradient(circle at 50% 30%,#2b2f63,#14162f);overflow:hidden;animation:bob 4s ease-in-out infinite}
+.think{display:inline-block;position:relative;background:#fff;border:3px solid var(--v);border-radius:28px;padding:8px 18px;font-weight:700;color:var(--v);margin:6px 0 24px;min-height:2.6em;box-shadow:0 6px 0 var(--line)}
+.think:before,.think:after{content:"";position:absolute;background:#fff;border:3px solid var(--v);border-radius:50%}
+.think:before{width:14px;height:14px;left:22px;bottom:-22px}.think:after{width:8px;height:8px;left:12px;bottom:-34px}
+.cur:after{content:"▍";color:var(--co);animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:0}}
+.btn{display:inline-block;margin:8px 10px 0 0;padding:12px 22px;border-radius:16px;background:var(--v);color:#fff;text-decoration:none;font-weight:800;box-shadow:0 6px 0 #5a3fd6;transition:.2s}
+.btn:hover{transform:translateY(3px);box-shadow:0 3px 0 #5a3fd6}
+.btn.o{background:#fff;color:var(--v);border:2px solid var(--v);box-shadow:0 6px 0 var(--line)}
+.avatar{position:relative;width:min(330px,78vw);aspect-ratio:1;justify-self:center}
+.avatar .ring{position:absolute;inset:-8px;border-radius:50%;background:conic-gradient(var(--t),var(--v),var(--co),var(--y),var(--t));animation:spin 9s linear infinite}
+.avatar .in{position:absolute;inset:0;border-radius:50%;border:6px solid #fff;background:linear-gradient(160deg,#d9ccff,#bdf0e8);overflow:hidden;animation:bob 4s ease-in-out infinite}
 .avatar svg{width:100%;height:100%;display:block}
 @keyframes spin{to{transform:rotate(360deg)}}@keyframes bob{50%{transform:translateY(-8px)}}
-.orb{position:absolute;inset:-18px;animation:spin 14s linear infinite}
-.orb span{position:absolute;font-size:1.7rem;left:50%;top:0;transform-origin:0 calc(min(340px,80vw)/2 + 18px);filter:drop-shadow(0 0 8px var(--v))}
-.orb span:nth-child(1){transform:rotate(0)}.orb span:nth-child(2){transform:rotate(90deg)}.orb span:nth-child(3){transform:rotate(180deg)}.orb span:nth-child(4){transform:rotate(270deg)}
+.fl{position:absolute;font-size:2rem;z-index:1;animation:fl 5s ease-in-out infinite;filter:drop-shadow(0 4px 6px #7c5cff44)}
+@keyframes fl{50%{transform:translateY(-16px) rotate(12deg)}}
 .eye{transform-box:fill-box;transform-origin:center;animation:eyes 5s infinite}
 @keyframes eyes{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
-.tw{animation:tw 2.4s ease-in-out infinite}@keyframes tw{50%{opacity:.2;transform:scale(.6)}}
-.tw{transform-box:fill-box;transform-origin:center}
-.note{position:fixed;bottom:-40px;font-size:1.6rem;opacity:.5;pointer-events:none;z-index:1;animation:up linear infinite}
+.rise{position:fixed;bottom:-40px;font-size:1.6rem;opacity:.35;pointer-events:none;z-index:0;animation:up linear infinite;color:var(--v)}
 @keyframes up{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:40px}
-.stat{text-align:center;padding:20px 10px}.stat b{display:block;font-size:2.3rem;background:linear-gradient(90deg,var(--c),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
-.card{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:20px;backdrop-filter:blur(6px);transition:transform .2s,border-color .3s,box-shadow .3s;transform-style:preserve-3d}
-.card:hover{border-color:var(--v);box-shadow:0 12px 40px #8b5cf633}
-.card h3{font-size:1.08rem}.card p,.card li{color:var(--mut);font-size:.95rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-top:30px;position:relative;z-index:1}
+.stat{text-align:center;border-radius:20px;padding:18px 10px;color:#fff;font-weight:700;box-shadow:0 8px 0 #0002}
+.stat b{display:block;font-size:2.4rem}
+.s1{background:var(--v)}.s2{background:var(--t)}.s3{background:var(--co)}.s4{background:#f0a500}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;position:relative;z-index:1}
+.card{background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 8px 0 var(--line);transition:transform .2s,box-shadow .2s;position:relative;z-index:1}
+.card:hover{transform:translateY(-5px);box-shadow:0 13px 0 var(--line)}
+.card h3{font-size:1.06rem}.card p,.card li{color:var(--mut);font-size:.95rem;margin:.3em 0}
 .card ul{padding-left:18px;margin:6px 0}
-.tag{display:inline-block;padding:3px 12px;border-radius:99px;font-size:.8rem;font-weight:700;background:linear-gradient(90deg,#22d3ee33,#f472b633);border:1px solid var(--line);color:var(--ink)}
-.tl{position:relative;margin:20px 0 0 10px;padding-left:28px;border-left:3px solid transparent;border-image:linear-gradient(var(--c),var(--v),var(--p)) 1}
-.tl .card{margin-bottom:16px;position:relative}
-.tl .card:before{content:"";position:absolute;left:-39px;top:24px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--c);box-shadow:0 0 14px var(--c)}
-.pend{border:2px dashed #fbbf24;background:#fbbf2418;border-radius:12px;padding:10px 14px;color:#fde68a;font-size:.92rem;margin:14px 0}
-.big{font-size:2.4rem;display:inline-block;animation:bob 3s ease-in-out infinite}
+.tag{display:inline-block;padding:3px 12px;border-radius:99px;font-size:.8rem;font-weight:800;background:#efe9ff;color:var(--v);margin:2px 4px 2px 0}
+.tag.g{background:#d6f5f0;color:#0d8c7d}.tag.r{background:#ffe1e8;color:#d93b62}.tag.y{background:#fff0c7;color:#9a6b00}
+.step{width:44px;height:44px;border-radius:50%;background:var(--v);color:#fff;display:grid;place-items:center;font-weight:900;font-size:1.2rem;margin-bottom:6px}
+.path .card:nth-child(2) .step{background:var(--t)}.path .card:nth-child(3) .step{background:var(--co)}.path .card:nth-child(4) .step{background:#f0a500}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0;position:relative;z-index:1}
+.tabs button{font:inherit;font-weight:700;border:2px solid var(--v);background:#fff;color:var(--v);border-radius:99px;padding:7px 16px;cursor:pointer;transition:.2s}
+.tabs button.on,.tabs button:hover{background:var(--v);color:#fff}
+.cat-neuro{border-top:7px solid var(--v)}.cat-infancia{border-top:7px solid var(--co)}.cat-musica{border-top:7px solid var(--t)}.cat-social{border-top:7px solid var(--y)}
+.tl{position:relative;margin:24px 0 0 14px;padding-left:34px;border-left:4px dashed var(--v);z-index:1}
+.tl .card{margin-bottom:22px}
+.tl .card:before{content:attr(data-y);position:absolute;left:-93px;top:14px;background:var(--v);color:#fff;font-weight:900;border-radius:99px;padding:3px 12px;font-size:.85rem;box-shadow:0 4px 0 #5a3fd6}
+.hrs{height:12px;border-radius:99px;background:#efe9ff;overflow:hidden;margin:10px 0 2px}
+.hrs i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--t),var(--v),var(--co));transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.pend{border:3px dashed #f0a500;background:#fff6dc;border-radius:16px;padding:10px 14px;color:#7a5200;font-size:.92rem;margin:14px 0;position:relative;z-index:1}
 table{width:100%;border-collapse:collapse;display:block;overflow-x:auto;font-size:.92rem}
-th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;color:var(--mut)}th{color:var(--ink);background:var(--glass)}
-.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}.rv.on{opacity:1;transform:none}
-footer{margin-top:70px;padding:30px 20px;text-align:center;color:var(--mut);border-top:1px solid var(--line);font-size:.9rem}
-@media(max-width:760px){#hero{grid-template-columns:1fr;text-align:center;min-height:auto;padding-top:30px}.avatar{order:-1}.orb span{display:none}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+th,td{border:2px solid var(--line);padding:9px 11px;text-align:left;color:var(--mut)}th{color:var(--ink);background:#efe9ff}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}.rv.on{opacity:1;transform:none}
+footer{margin-top:70px;padding:30px 20px;text-align:center;color:#fff;background:linear-gradient(90deg,var(--v),var(--co));font-size:.92rem}footer a{color:#fff}
+@media(max-width:760px){#hero{grid-template-columns:1fr;text-align:center;min-height:auto;padding-top:30px}.avatar{order:-1}.tl{margin-left:4px;padding-left:22px}.tl .card:before{position:static;display:inline-block;margin-bottom:8px}.fl{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hrs i{width:var(--w)!important}}
 </style>
 </head>
 <body>
 <div id="bar"></div>
 <header><nav>
-<b>✦ Marisa Nieves</b>
-<a href="#inicio">Inicio</a><a href="#sobre-mi">Sobre mí</a><a href="#formacion">Formación</a><a href="#trayectoria">Trayectoria</a><a href="#actividades">Actividades</a><a href="#ia">Uso de la IA</a>
+<b>Ψ Marisa Nieves</b>
+<a href="#inicio">Inicio</a><a href="#sobre-mi">Sobre mí</a><a href="#estudios">Estudios</a><a href="#formacion">Formación</a><a href="#practicas">Prácticas</a><a href="#actividades">Actividades</a><a href="#ia">IA</a>
 </nav></header>
 <main>
 
 <section id="inicio">
 <div id="hero">
-<canvas id="net"></canvas>
+<div class="blob" style="width:380px;height:380px;background:#d9ccff;left:-120px;top:-20px"></div>
+<div class="blob" style="width:300px;height:300px;background:#bdf0e8;right:-100px;bottom:-40px;animation-delay:-4s"></div>
 <div>
 <span class="tag">✨ Portafolio digital · UCJC</span>
 <h1 class="hi">Hola, soy <span class="grad">Marisa Nieves</span></h1>
-<div class="typed" id="typed"></div>
-<p>Bienvenidas y bienvenidos a mi portafolio de <strong>Tecnologías Aplicadas a las Didácticas Específicas</strong> (Máster en Formación del Profesorado de Secundaria, especialidad Orientación Educativa). Aquí cuento quién soy y enseño mis prácticas con herramientas digitales.</p>
+<div class="think"><span id="typed" class="cur"></span></div>
+<p>Bienvenidas y bienvenidos a mi portafolio de <strong>Tecnologías Aplicadas a las Didácticas Específicas</strong>, asignatura del Máster Universitario en Educación Secundaria (especialidad Orientación Educativa) de la UCJC. Aquí cuento quién soy y enseño mis prácticas con herramientas digitales.</p>
 <a class="btn" href="#actividades">Ver actividades 🚀</a><a class="btn o" href="#sobre-mi">Conóceme</a>
 </div>
 <div class="avatar">
+<span class="fl" style="left:-30px;top:8%">🧠</span><span class="fl" style="right:-26px;top:2%;animation-delay:-1s">💭</span><span class="fl" style="left:-20px;bottom:6%;animation-delay:-2s">🧩</span><span class="fl" style="right:-24px;bottom:12%;animation-delay:-3s">🎵</span>
 <div class="ring"></div>
-<div class="orb"><span>🧠</span><span>🎵</span><span>📚</span><span>💜</span></div>
 <div class="in">
 <svg viewBox="0 0 300 340" role="img" aria-label="Dibujo de Marisa: pelo negro largo con raya al medio, sonrisa y camiseta azul marino">
 <path d="M58 172C46 62 108 14 150 14s104 48 92 158l12 140H46z" fill="#12141b"/>
@@ -105,80 +116,85 @@ footer{margin-top:70px;padding:30px 20px;text-align:center;color:var(--mut);bord
 <g class="eye"><ellipse cx="122" cy="132" rx="9" ry="10" fill="#3b2418"/><circle cx="125" cy="128" r="3" fill="#fff"/></g>
 <g class="eye"><ellipse cx="178" cy="132" rx="9" ry="10" fill="#3b2418"/><circle cx="181" cy="128" r="3" fill="#fff"/></g>
 <path d="M150 138q-7 30-13 35 13 7 26 0-6-5-13-35" fill="none" stroke="#dba58a" stroke-width="3" stroke-linecap="round"/>
-<circle cx="105" cy="165" r="12" fill="#f08a8a" opacity=".25"/><circle cx="195" cy="165" r="12" fill="#f08a8a" opacity=".25"/>
+<circle cx="105" cy="165" r="12" fill="#f08a8a" opacity=".3"/><circle cx="195" cy="165" r="12" fill="#f08a8a" opacity=".3"/>
 <path d="M131 191q19 22 38 0q-19 6-38 0z" fill="#fff"/>
 <path d="M127 189q23 25 46 0" fill="none" stroke="#e5675f" stroke-width="5" stroke-linecap="round"/>
-<g fill="#fde68a"><path class="tw" d="M40 60l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path class="tw" style="animation-delay:.8s" d="M255 90l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path class="tw" style="animation-delay:1.5s" d="M236 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g>
 </svg>
 </div></div>
 </div>
 <div class="stats">
-<div class="card stat rv"><b data-n="785">0</b>horas de prácticas</div>
-<div class="card stat rv"><b data-n="13">0</b>cursos y expertos</div>
-<div class="card stat rv"><b data-n="3">0</b>másteres</div>
-<div class="card stat rv"><b>B2</b>inglés Cambridge</div>
+<div class="stat s1 rv"><b data-n="785">0</b>horas de prácticas</div>
+<div class="stat s2 rv"><b data-n="13">0</b>cursos y expertos</div>
+<div class="stat s3 rv"><b data-n="3">0</b>másteres oficiales</div>
+<div class="stat s4 rv"><b>B2</b>inglés Cambridge</div>
 </div>
 </section>
 
 <section id="sobre-mi">
-<h2>Sobre mí</h2>
+<h2><span class="psi">Ψ</span>Sobre mí</h2>
 <p class="sub">Quién soy, qué he hecho y hacia dónde voy.</p>
 <div class="card rv">
-<span class="tag">🧠 Psicóloga · Neuropsicología clínica</span>
+<span class="tag">🧠 Psicóloga</span><span class="tag g">Neuropsicología clínica</span><span class="tag r">Orientación educativa</span><span class="tag y">🎶 Musicoterapia</span>
 <h3>María Isabel Nieves Solís</h3>
-<p>Soy psicóloga: graduada por la Universidad de Jaén (Mención en Psicología de la Salud) y con el Máster en Psicología General Sanitaria terminado. Ahora curso el Máster en Neuropsicología Clínica y el Máster de Profesorado de Secundaria, porque quiero unir la intervención clínica con la orientación educativa.</p>
-<p>He trabajado en valoración psicológica, seguimiento e intervención individual con personas mayores, niños y pacientes con daño cerebral o enfermedades neurodegenerativas, junto a equipos de logopedia, fisioterapia y terapia ocupacional. Además, la música es parte de mi vida y de mi formación (Terapias Musicales y Musicoterapia Infantil). 🎶</p>
+<p>Soy psicóloga: graduada por la Universidad de Jaén (Mención en Psicología de la Salud) y con el Máster Universitario en Psicología General Sanitaria terminado. Ahora curso el Máster en Neuropsicología Clínica y el Máster Universitario en Educación Secundaria (Orientación Educativa), porque quiero unir la intervención clínica con la orientación educativa.</p>
+<p>He trabajado en valoración psicológica, seguimiento e intervención individual con personas mayores, niños y pacientes con daño cerebral o enfermedades neurodegenerativas, junto a equipos de logopedia, fisioterapia y terapia ocupacional. La música es parte de mi vida y de mi formación (Terapias Musicales y Musicoterapia Infantil). 🎶</p>
 <a class="btn" href="cv.pdf">Ver mi CV 📄</a><a class="btn o" href="mailto:marisanievessolis@gmail.com">Escríbeme ✉️</a>
 </div>
 <div class="grid" style="margin-top:16px">
-<div class="card rv"><h3>🩺 Evaluación</h3><p>WAIS-IV, WISC-V, NEPSY-II, MoCA, MMSE, PIC-N, CREA, d2-R, SENA</p></div>
+<div class="card rv"><h3>🩺 Pruebas de evaluación</h3><p>WAIS-IV, WISC-V, NEPSY-II, MoCA, MMSE, PIC-N, CREA, d2-R, SENA</p></div>
 <div class="card rv"><h3>📊 Análisis y búsqueda</h3><p>SPSS · PubMed, APA PsycInfo y Scopus</p></div>
-<div class="card rv"><h3>🌍 Idiomas</h3><p>Español (nativo) · Inglés B2 (Cambridge First Certificate, 2021)</p></div>
+<div class="card rv"><h3>🌍 Idiomas</h3><p>Español (nativo)<br>Inglés B2 · Cambridge First Certificate (agosto de 2021, puntuación 163)</p></div>
+</div>
+</section>
+
+<section id="estudios">
+<h2><span class="psi">Ψ</span>Estudios oficiales</h2>
+<p class="sub">Mi recorrido académico, paso a paso.</p>
+<div class="grid path">
+<div class="card rv"><div class="step">1</div><span class="tag g">✅ Finalizado</span><h3>Grado en Psicología</h3><p>Universidad de Jaén</p><p>2020 – 2024 · Mención en Psicología de la Salud</p></div>
+<div class="card rv"><div class="step">2</div><span class="tag g">✅ Finalizado</span><h3>Máster Universitario en Psicología General Sanitaria</h3><p>Universidad Internacional de La Rioja (UNIR)</p><p>Oct. 2024 – feb. 2026</p></div>
+<div class="card rv"><div class="step">3</div><span class="tag y">⏳ En curso</span><h3>Máster en Neuropsicología Clínica</h3><p>Universidad Internacional de Valencia (VIU)</p><p>Desde oct. 2025 · 60 ECTS</p></div>
+<div class="card rv"><div class="step">4</div><span class="tag y">⏳ En curso</span><h3>Máster Universitario en Educación Secundaria</h3><p>Universidad Camilo José Cela (UCJC)</p><p>Especialidad en Orientación Educativa</p></div>
 </div>
 </section>
 
 <section id="formacion">
-<h2>Formación</h2>
-<p class="sub">Estudios oficiales y formación complementaria.</p>
-<div class="grid">
-<div class="card rv"><span class="big">🎓</span><h3>Máster en Formación del Profesorado de Secundaria <small>(en curso)</small></h3><p>Universidad Camilo José Cela · Orientación Educativa</p></div>
-<div class="card rv"><span class="big">🧠</span><h3>Máster en Neuropsicología Clínica <small>(en curso)</small></h3><p>Universidad Internacional de Valencia · desde oct. 2025 · 60 ECTS</p></div>
-<div class="card rv"><span class="big">🩺</span><h3>Máster Univ. en Psicología General Sanitaria</h3><p>Universidad Internacional de La Rioja · 2024 – 2026</p></div>
-<div class="card rv"><span class="big">📘</span><h3>Grado en Psicología</h3><p>Universidad de Jaén · 2020 – 2024 · Mención en Psicología de la Salud</p></div>
-</div>
-<h3 style="margin-top:34px">Formación complementaria</h3>
-<p class="sub">Los títulos propios y de formación permanente no tienen carácter oficial.</p>
-<div class="grid">
-<div class="card rv"><h3>🔬 Neuropsicología y salud</h3><ul><li>Máster de Actualización en Intervención Psicológica y Salud Mental · UDIMA</li><li>Especialización en Psicofarmacología · EUNEIZ · 350 h</li><li>Experto en Psicología Cognitivo-Conductual Aplicada · TECH · 600 h</li></ul></div>
-<div class="card rv"><h3>🧒 Infancia, familia y educación</h3><ul><li>Neuroeducación · Univ. San Jorge · 875 h</li><li>Atención y Tratamiento del Maltrato Infantil · EUNEIZ · 400 h</li><li>Experta en Psicoterapia en Infancia y Adolescencia · SIAC · 300 h</li><li>Experta en Intervención Psicosocial con Infancia, Familias y Adolescencia · SIAC · 300 h</li></ul></div>
-<div class="card rv"><h3>🎵 Música y expresión</h3><ul><li>Experto en Terapias Musicales y Bienestar Emocional · EUNEIZ · 500 h</li><li>Musicoterapia Infantil · SIAC · 150 h</li><li>Psicomotricidad, Juegos y Expresión Corporal · SIAC · 150 h</li></ul></div>
-<div class="card rv"><h3>🤝 Intervención social</h3><ul><li>Intervención Social y Comunitaria · Nebrija · 125 h</li><li>Mediación Familiar e Intervención · Nebrija · 125 h</li><li>La Actuación Familiar en Conductas Adictivas · Nebrija · 125 h</li></ul></div>
-</div>
+<h2><span class="psi">Ψ</span>Formación complementaria</h2>
+<p class="sub">Ordenada por fecha de inicio. Son títulos propios o de formación permanente, sin carácter oficial.</p>
+<div class="tabs" id="tabs"></div>
+<div class="grid" id="fgrid"></div>
 </section>
 
-<section id="trayectoria">
-<h2>Trayectoria práctica</h2>
+<section id="practicas">
+<h2><span class="psi">Ψ</span>Trayectoria práctica</h2>
+<p class="sub">785 horas de prácticas, en orden cronológico.</p>
 <div class="tl">
-<div class="card rv"><span class="tag">2025 · 550 h</span><h3>Psicóloga en prácticas · Neurovilla (Villarrobledo)</h3><p>Valoración al ingreso y seguimiento, planes individualizados, pruebas neuropsicológicas, atención a familias y sesiones de neurofeedback.</p></div>
-<div class="card rv"><span class="tag">2026 · 100 h</span><h3>Prácticas · Asociación Parkinson La Roda-CIRENC</h3><p>Valoración, seguimiento e intervención psicológica con personas con Parkinson y otras enfermedades neurodegenerativas.</p></div>
-<div class="card rv"><span class="tag">2024 · 135 h</span><h3>Investigación y evaluación · Universidad de Jaén</h3><p>Dolor crónico y fibromialgia: revisión de literatura científica y colaboración con AFIXA.</p></div>
+<div class="card rv" data-y="2024"><span class="tag">135 h</span><span class="tag g">Investigación</span><h3>Prácticas de investigación y evaluación psicológica</h3><p>Departamento de Psicología, Universidad de Jaén · línea de trabajo: dolor crónico y fibromialgia</p>
+<ul><li>Revisión crítica de literatura científica en Scopus, PubMed y PsycInfo.</li><li>Estudio de variables emocionales asociadas al dolor crónico desde la perspectiva de género.</li><li>Colaboración con la Asociación de Fibromialgia de Jaén (AFIXA).</li></ul>
+<div class="hrs"><i data-w="25%"></i></div></div>
+<div class="card rv" data-y="2025"><span class="tag">550 h</span><span class="tag r">Neurorrehabilitación</span><h3>Psicóloga en prácticas · Centro de Rehabilitación Neurológica Neurovilla</h3><p>Villarrobledo</p>
+<ul><li>Valoración psicológica al ingreso y seguimiento de usuarios con daño cerebral, enfermedades neurodegenerativas y trastornos del desarrollo.</li><li>Intervención individual con planes personalizados.</li><li>Aplicación, corrección e interpretación de pruebas neuropsicológicas estandarizadas.</li><li>Atención a usuarios y familiares con logopedia, fisioterapia y terapia ocupacional.</li><li>Sesiones de neurofeedback (plataforma NeuroUP) para la autorregulación emocional y cognitiva.</li></ul>
+<div class="hrs"><i data-w="100%"></i></div></div>
+<div class="card rv" data-y="2026"><span class="tag">100 h</span><span class="tag y">Neurodegenerativas</span><h3>Prácticas · Asociación Parkinson La Roda-CIRENC</h3><p>Albacete</p>
+<ul><li>Valoración, seguimiento e intervención psicológica con personas con Parkinson y otras enfermedades neurodegenerativas, con funciones equivalentes a las de Neurovilla.</li></ul>
+<div class="hrs"><i data-w="18%"></i></div></div>
 </div>
 </section>
 
 <section id="actividades">
-<h2>Actividades</h2>
+<h2><span class="psi">Ψ</span>Actividades</h2>
 <p class="sub">Prácticas de la asignatura Tecnologías Aplicadas a las Didácticas Específicas.</p>
 <div class="pend"><strong>Por completar:</strong> sustituye cada bloque por tu actividad real (herramienta, materia, qué se pedía, tu propuesta, enlaces y bibliografía) y cambia los títulos si tus actividades son otras. Borra este aviso al terminar.</div>
 <div class="grid">
 <article class="card rv" id="actividad-1"><span class="tag">Actividad 1</span><h3>📌 Padlet</h3><p>Aprendizaje colaborativo.</p><p>[Describe tu práctica y enlaza tu Padlet.]</p></article>
-<article class="card rv" id="actividad-2"><span class="tag">Actividad 2</span><h3>🏆 Gamificación</h3><p>Logros, feedback y recompensas.</p><p>[Tu propuesta y las cartas creadas.]</p></article>
-<article class="card rv" id="actividad-3"><span class="tag">Actividad 3</span><h3>📱 BYOD · Socrative</h3><p>Evaluación formativa en tiempo real.</p><p>[Tu test, enlace/QR e informes.]</p></article>
-<article class="card rv" id="actividad-4"><span class="tag">Actividad 4</span><h3>🎬 Flipped Classroom</h3><p>Clase invertida.</p><p>[Tu vídeo o propuesta de diseño.]</p></article>
+<article class="card rv" id="actividad-2"><span class="tag g">Actividad 2</span><h3>🏆 Gamificación</h3><p>Logros, feedback y recompensas.</p><p>[Tu propuesta y las cartas creadas.]</p></article>
+<article class="card rv" id="actividad-3"><span class="tag r">Actividad 3</span><h3>📱 BYOD · Socrative</h3><p>Evaluación formativa en tiempo real.</p><p>[Tu test, enlace/QR e informes.]</p></article>
+<article class="card rv" id="actividad-4"><span class="tag y">Actividad 4</span><h3>🎬 Flipped Classroom</h3><p>Clase invertida.</p><p>[Tu vídeo o propuesta de diseño.]</p></article>
 </div>
 </section>
 
 <section id="ia">
-<h2>Uso de la IA</h2>
+<h2><span class="psi">Ψ</span>Uso de la IA</h2>
 <p class="sub">Declaración de uso (nivel TAIA), herramientas y reflexión.</p>
 <div class="pend"><strong>Por completar:</strong> indica el nivel que te autoriza tu docente y declara con sinceridad qué herramientas has usado y para qué.</div>
 <div class="card rv"><table>
@@ -191,40 +207,44 @@ footer{margin-top:70px;padding:30px 20px;text-align:center;color:var(--mut);bord
 <footer>© 2026 María Isabel Nieves Solís · <a href="mailto:marisanievessolis@gmail.com">marisanievessolis@gmail.com</a></footer>
 
 <script>
-// barra de progreso
 const bar=document.getElementById('bar');
 addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
-// texto que se escribe
+// frases que se escriben
 const words=['Psicóloga 🧠','Neuropsicóloga clínica en formación','Musicoterapeuta 🎶','Futura orientadora educativa'];
 const t=document.getElementById('typed');let w=0,i=0,del=false;
 (function type(){const s=words[w];t.textContent=s.slice(0,i);
-if(!del&&i<s.length){i++;setTimeout(type,70)}
-else if(!del){del=true;setTimeout(type,1400)}
-else if(i>0){i--;setTimeout(type,35)}
-else{del=false;w=(w+1)%words.length;setTimeout(type,300)}})();
-// aparecer al hacer scroll + contadores
+if(!del&&i<s.length){i++;setTimeout(type,70)}else if(!del){del=true;setTimeout(type,1400)}
+else if(i>0){i--;setTimeout(type,35)}else{del=false;w=(w+1)%words.length;setTimeout(type,300)}})();
+// formación complementaria (ordenada por fecha de inicio)
+const F=[
+['neuro','Máster de Actualización en Intervención Psicológica y Salud Mental','UDIMA','Mar. 2025 – mar. 2026','60 ECTS',''],
+['infancia','Experta/o en Psicoterapia en Infancia y Adolescencia','Instituto SIAC','Jun. 2025 – jun. 2026','300 h','Nota 10,00'],
+['infancia','Experta/o en Intervención Psicosocial con Infancia, Familias y Adolescencia','Instituto SIAC','Jun. 2025 – jun. 2026','300 h','Nota 8,17'],
+['musica','Curso de Musicoterapia Infantil','Instituto SIAC','Jun. 2025 – jun. 2026','150 h','Nota 9,83'],
+['musica','Curso de Psicomotricidad, Juegos y Expresión Corporal','Instituto SIAC','Jun. 2025 – jun. 2026','150 h','Nota 9,00'],
+['neuro','Curso de Especialización en Psicofarmacología','EUNEIZ','Oct. – dic. 2025','350 h · 14 ECTS',''],
+['infancia','Curso de Especialización en Atención y Tratamiento del Maltrato Infantil','EUNEIZ','Oct. 2025 – ene. 2026','400 h · 16 ECTS',''],
+['musica','Experto Universitario en Terapias Musicales y Bienestar Emocional','EUNEIZ','Nov. 2025 – mar. 2026','500 h · 20 ECTS',''],
+['social','Intervención Social y Comunitaria','Universidad Nebrija','Dic. 2025 – ene. 2026','125 h · 5 ECTS',''],
+['social','Mediación Familiar e Intervención','Universidad Nebrija','Dic. 2025 – ene. 2026','125 h · 5 ECTS',''],
+['social','La Actuación Familiar en Conductas Adictivas','Universidad Nebrija','Dic. 2025 – ene. 2026','125 h · 5 ECTS',''],
+['infancia','Diploma de Especialización Universitaria en Neuroeducación','Universidad San Jorge','Finalizado en ene. 2026','875 h · 35 ECTS',''],
+['neuro','Experto Universitario en Psicología Cognitivo-Conductual Aplicada','TECH Universidad','Mar. – jun. 2026','600 h · 24 ECTS','']];
+const C={all:'Todo',neuro:'🔬 Neuropsicología y salud',infancia:'🧒 Infancia, familia y educación',musica:'🎵 Música y expresión',social:'🤝 Intervención social'};
+const tabs=document.getElementById('tabs'),g=document.getElementById('fgrid');
+function show(k){tabs.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));
+g.innerHTML=F.filter(f=>k==='all'||f[0]===k).map(f=>`<div class="card cat-${f[0]}"><h3>${f[1]}</h3><p><strong>${f[2]}</strong></p><p>📅 ${f[3]}</p><span class="tag">${f[4]}</span>${f[5]?`<span class="tag g">${f[5]}</span>`:''}</div>`).join('')}
+Object.entries(C).forEach(([k,v])=>{const b=document.createElement('button');b.textContent=v;b.dataset.k=k;b.onclick=()=>show(k);tabs.appendChild(b)});
+show('all');
+// aparecer al hacer scroll, contadores y barras de horas
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');
-const b=e.target.querySelector('[data-n]');if(b){const n=+b.dataset.n;let c=0;const st=Math.max(1,Math.ceil(n/50));
-const id=setInterval(()=>{c=Math.min(n,c+st);b.textContent=c+(n>100?'+':'');if(c>=n)clearInterval(id)},30)}
+const b=e.target.querySelector('[data-n]');if(b){const n=+b.dataset.n;let c=0;const st=Math.max(1,Math.ceil(n/50));const id=setInterval(()=>{c=Math.min(n,c+st);b.textContent=c;if(c>=n)clearInterval(id)},30)}
+const h=e.target.querySelector('.hrs i');if(h)h.style.width=h.dataset.w;
 io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-// tarjetas con efecto 3D
-document.querySelectorAll('.card').forEach(c=>{
-c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
-c.style.transform=`perspective(700px) rotateY(${x*8}deg) rotateX(${-y*8}deg) translateY(-3px)`});
-c.addEventListener('mouseleave',()=>c.style.transform='')});
-// notas musicales flotando
-['🎵','🎶','✨','💜'].forEach((n,k)=>{for(let j=0;j<3;j++){const s=document.createElement('span');s.className='note';s.textContent=n;
-s.style.left=Math.random()*100+'vw';s.style.animationDuration=(12+Math.random()*12)+'s';s.style.animationDelay=(-Math.random()*20)+'s';document.body.appendChild(s)}});
-// red de neuronas
-const cv=document.getElementById('net'),x=cv.getContext('2d');let P=[];
-function fit(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;P=Array.from({length:Math.min(60,cv.width/16)},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5}))}
-fit();addEventListener('resize',fit);
-(function draw(){x.clearRect(0,0,cv.width,cv.height);
-P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>cv.width)p.vx*=-1;if(p.y<0||p.y>cv.height)p.vy*=-1;x.fillStyle='#22d3ee';x.beginPath();x.arc(p.x,p.y,2,0,7);x.fill()});
-for(let a=0;a<P.length;a++)for(let b=a+1;b<P.length;b++){const d=Math.hypot(P[a].x-P[b].x,P[a].y-P[b].y);
-if(d<120){x.strokeStyle=`rgba(139,92,246,${1-d/120})`;x.beginPath();x.moveTo(P[a].x,P[a].y);x.lineTo(P[b].x,P[b].y);x.stroke()}}
-requestAnimationFrame(draw)})();
+// símbolos que suben
+['Ψ','🧠','💭','🎵','🧩'].forEach(n=>{for(let j=0;j<3;j++){const s=document.createElement('span');s.className='rise';s.textContent=n;
+s.style.left=Math.random()*100+'vw';s.style.animationDuration=(14+Math.random()*12)+'s';s.style.animationDelay=(-Math.random()*20)+'s';document.body.appendChild(s)}});
 </script>
 </body>
 </html>
