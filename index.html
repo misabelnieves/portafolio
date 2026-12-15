@@ -141,15 +141,24 @@ section{padding-top:36px!important}#inicio{padding-top:6px!important}
 
 <section id="sobre-mi">
 <h2><span class="psi">Ψ</span>Sobre mí</h2>
-<p class="sub">Quién soy, qué he hecho y hacia dónde voy.</p>
-<div class="card rv">
-<span class="tag">🧠 Psicóloga</span><span class="tag g">Neuropsicología clínica</span><span class="tag r">Orientación educativa</span><span class="tag y">🎶 Musicoterapia</span>
-<h3>María Isabel Nieves Solís</h3>
-<p>Soy psicóloga: graduada por la Universidad de Jaén (Mención en Psicología de la Salud) y con el Máster Universitario en Psicología General Sanitaria terminado. Ahora curso el Máster en Neuropsicología Clínica y el Máster Universitario en Educación Secundaria (Orientación Educativa), porque quiero unir la intervención clínica con la orientación educativa.</p>
-<p>He trabajado en valoración psicológica, seguimiento e intervención individual con personas mayores, niños y pacientes con daño cerebral o enfermedades neurodegenerativas, junto a equipos de logopedia, fisioterapia y terapia ocupacional. La música es parte de mi vida y de mi formación (Terapias Musicales y Musicoterapia Infantil). 🎶</p>
-<a class="btn" href="cv.pdf">Ver mi CV 📄</a><a class="btn o" href="mailto:marisanievessolis@gmail.com">Escríbeme ✉️</a>
+<p class="sub">Quién soy, de dónde vengo y a dónde voy.</p>
+<div class="grid">
+<div class="card rv"><span class="big">👋</span><h3>Quién soy</h3>
+<p>Soy María Isabel Nieves Solís, Marisa. Soy psicóloga y soy de Villarrobledo (Albacete).</p>
+<p>Tengo el Grado en Psicología y el Máster Universitario en Psicología General Sanitaria. También tengo formación complementaria en neuropsicología, intervención con infancia y familias, intervención social y terapias musicales.</p></div>
+<div class="card rv"><span class="big">📍</span><h3>De dónde vengo</h3>
+<ul><li><strong>2020 – 2024:</strong> Grado en Psicología, Universidad de Jaén (Mención en Psicología de la Salud).</li>
+<li><strong>2024:</strong> prácticas de investigación en el Departamento de Psicología de la Universidad de Jaén, sobre dolor crónico y fibromialgia (135 h).</li>
+<li><strong>2024 – 2026:</strong> Máster Universitario en Psicología General Sanitaria, UNIR.</li>
+<li><strong>2025:</strong> prácticas en el Centro de Rehabilitación Neurológica Neurovilla, en Villarrobledo (550 h).</li>
+<li><strong>2026:</strong> prácticas en la Asociación Parkinson La Roda-CIRENC, en Albacete (100 h).</li></ul></div>
+<div class="card rv"><span class="big">🧭</span><h3>A dónde voy</h3>
+<p>Ahora mismo estoy cursando:</p>
+<ul><li>Máster en Neuropsicología Clínica, Universidad Internacional de Valencia (desde octubre de 2025).</li>
+<li>Máster Universitario en Educación Secundaria, especialidad Orientación Educativa, UCJC. Este portafolio es un trabajo de la asignatura Tecnologías Aplicadas a las Didácticas Específicas.</li></ul></div>
 </div>
-<div class="grid" style="margin-top:16px">
+<div><a class="btn" href="cv.pdf">Ver mi CV 📄</a><a class="btn o" href="mailto:marisanievessolis@gmail.com">Escríbeme ✉️</a></div>
+<div class="grid" style="margin-top:22px">
 <div class="card rv"><h3>🩺 Pruebas de evaluación</h3><p>WAIS-IV, WISC-V, NEPSY-II, MoCA, MMSE, PIC-N, CREA, d2-R, SENA</p></div>
 <div class="card rv"><h3>📊 Análisis y búsqueda</h3><p>SPSS · PubMed, APA PsycInfo y Scopus</p></div>
 <div class="card rv"><h3>🌍 Idiomas</h3><p>Español (nativo)<br>Inglés B2 · Cambridge First Certificate (agosto de 2021, puntuación 163)</p></div>
@@ -209,7 +218,7 @@ section{padding-top:36px!important}#inicio{padding-top:6px!important}
 const bar=document.getElementById('bar');
 addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
 // frases que se escriben
-const words=['Psicóloga 🧠','Neuropsicóloga clínica en formación','Musicoterapeuta 🎶','Futura orientadora educativa'];
+const words=['Psicóloga 🧠','Máster en Psicología General Sanitaria','Cursando Neuropsicología Clínica','Cursando Orientación Educativa 🎓'];
 const t=document.getElementById('typed');let w=0,i=0,del=false;
 (function type(){const s=words[w];t.textContent=s.slice(0,i);
 if(!del&&i<s.length){i++;setTimeout(type,70)}else if(!del){del=true;setTimeout(type,1400)}
