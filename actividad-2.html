@@ -118,6 +118,24 @@ details.acc li,details.acc p{color:var(--mut);font-size:.95rem}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .ok{border-left:5px solid var(--t);padding-left:12px}.no{border-left:5px solid var(--co);padding-left:12px}
 .todo{background:#fff6dc;border:2px dashed #f0a500;border-radius:12px;padding:8px 12px;color:#7a5200!important}
+
+.tblw{overflow-x:auto;border:2px solid var(--line);border-radius:18px;background:#fff;margin:14px 0}
+.tbl{width:100%;min-width:680px;border-collapse:collapse;display:table;font-size:.93rem}
+.tbl th{background:#f6f2ff;color:var(--v);font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;border:0;border-bottom:2px solid var(--line);padding:10px 14px}
+.tbl td{border:0;border-top:1px solid var(--line);padding:14px;vertical-align:middle;color:var(--mut)}
+.tbl tr:first-child td{border-top:0}
+.tbl td b{color:var(--ink)}
+.nm{display:flex;align-items:center;gap:12px;min-width:170px}
+.nm img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 0 0 2px var(--line),0 4px 10px #7c5cff22;flex:none}
+.nm strong{display:block;color:var(--ink);font-size:1rem;line-height:1.2}
+.nm small{color:var(--co);font-weight:800;font-size:.72rem;text-transform:uppercase;letter-spacing:.04em}
+.pt{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--v);color:#fff;font-weight:900;box-shadow:0 4px 0 #5a3fd6}
+.tbl td:last-child,.tbl th:last-child{text-align:center}
+.cartas2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,440px));gap:40px;justify-content:center;margin:22px 0 8px}
+.cartas2 figure{margin:0;text-align:center}
+.cartas2 img{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 18px #2b23505a)}
+.pill{display:inline-block;margin-top:14px;padding:5px 16px;border-radius:99px;font-size:.78rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.pill.l{background:#efe9ff;color:var(--v)}.pill.r{background:#ffe1e8;color:#d93b62}
 </style>
 </head>
 <body>
@@ -129,11 +147,42 @@ details.acc li,details.acc p{color:var(--mut);font-size:.95rem}
 <main>
 <div class="phead"><div class="blob" style="width:300px;height:300px;background:#d9ccff;right:-80px;top:-40px"></div>
 <a href="actividades.html" style="font-weight:800;text-decoration:none">← Todas las actividades</a>
-<div class="acthead" style="margin-top:10px"><span class="num">02</span><div><span class="tag g">Logros, feedback y recompensas</span><h1 style="font-size:clamp(1.6rem,4vw,2.4rem)"><span class="grad">🏆 Gamificación</span></h1></div></div>
+<div class="acthead" style="margin-top:10px"><span class="num">02</span><div><span class="tag g">Logros, feedback y recompensas</span><h1 style="font-size:clamp(1.6rem,4vw,2.4rem)"><span class="grad">Misión Tutoría: logros y recompensas</span></h1></div></div>
 </div>
 <div class="card act rv">
-<div class="fichas"><div class="fi"><b>🎯 Enfoque</b>Logros, feedback y recompensas</div></div>
-<div class="pend">🚧 Esta actividad está en preparación. Aquí aparecerá cuando esté terminada.</div>
+<div class="fichas">
+<div class="fi"><b>👥 Destinatarios</b>Alumnado de 2.º de ESO</div>
+<div class="fi"><b>🧭 Ámbito</b>Tutoría y Acción Tutorial</div>
+<div class="fi"><b>🌱 Contenido</b>Hábitos de estudio, orientación académica y profesional y cooperación</div>
+<div class="fi"><b>🛠️ Herramienta</b>Hearthcards</div>
+<div class="fi"><b>🔑 Competencias clave</b>Personal, social y de aprender a aprender; ciudadana</div>
+</div>
+<div class="fi" style="margin-bottom:6px"><b>🎯 Objetivo</b>Fomentar hábitos de estudio, el conocimiento de opciones formativas y la ayuda entre compañeros mediante logros observables, que se traducen en puntos canjeables por recompensas.</div>
+
+<details class="acc" open><summary>📋 Qué pedía la práctica</summary><div><ul><li>Una tabla con 4 logros, con puntuación baja y centrados en habilidades o competencias del alumnado.</li><li>2 recompensas con una puntuación más alta que la de los logros, que trabajen el refuerzo positivo y el negativo.</li><li>Diseñar en Hearthcards una carta de logro y otra de recompensa, con estética distinta, descripción y puntuación.</li></ul><p>La gamificación consiste en usar elementos de juego en contextos que no son de juego (Deterding et al., 2011). La práctica forma parte del portafolio final de la asignatura.</p></div></details>
+
+<details class="acc"><summary>🎮 Cómo funciona el juego</summary><div><ul><li>El tutor o tutora anota los puntos en una hoja de seguimiento solo cuando ve la prueba del logro: una ficha, una firma o una presentación.</li><li>Los logros se pueden repetir, como máximo una vez por semana cada uno, y cada vez suman sus puntos.</li><li>Con los puntos se canjean las recompensas: una de refuerzo positivo y otra de refuerzo negativo.</li><li>No hay ranking. La hoja se ordena alfabéticamente y cada alumno o alumna ve su propio progreso, para evitar la competitividad.</li></ul><p><strong>Coherencia de la puntuación.</strong> Cada logro vale entre 15 y 25 puntos y las recompensas cuestan 50 y 60, así que ninguna se consigue con un solo logro: hay que acumular al menos tres. Con los cuatro logros se obtienen 80 puntos, por lo que el alumnado decide qué recompensa canjear y cuándo.</p></div></details>
+
+<details class="acc" open><summary>🏅 Los 4 logros</summary><div><div class="tblw"><table class="tbl"><tr><th>Logro</th><th>Justificación pedagógica</th><th>Descripción y prueba</th><th>Puntos</th></tr><tr><td><div class="nm"><img src="agenda-al-dia.jpg" alt="" loading="lazy"><div><strong>Agenda al día</strong><small>Organización</small></div></div></td><td>Aprender a aprender: organización y responsabilidad con las tareas.</td><td><b>Qué hay que hacer:</b> tener anotados en la agenda todos los deberes y exámenes de la semana.<br><b>Cómo se comprueba:</b> el tutor o tutora revisa la agenda el viernes y la firma.</td><td><span class="pt">15</span></td></tr><tr><td><div class="nm"><img src="plan-de-estudio.jpg" alt="" loading="lazy"><div><strong>Plan de estudio</strong><small>Planificación</small></div></div></td><td>Aprender a aprender: planificación del tiempo de estudio.</td><td><b>Qué hay que hacer:</b> entregar un horario semanal de estudio antes de un examen, con asignaturas, días y duración de cada sesión.<br><b>Cómo se comprueba:</b> el tutor o tutora recoge la ficha y comprueba que tiene los tres apartados completos.</td><td><span class="pt">20</span></td></tr><tr><td><div class="nm"><img src="explorador-del-futuro.jpg" alt="" loading="lazy"><div><strong>Explorador del futuro</strong><small>Orientación</small></div></div></td><td>Orientación académica y profesional: conocer opciones formativas y profesiones.</td><td><b>Qué hay que hacer:</b> investigar una profesión o un ciclo formativo y presentarlo en 2 minutos a la clase, con una ficha de 3 datos: estudios necesarios, duración y salidas.<br><b>Cómo se comprueba:</b> el tutor o tutora lo observa en la presentación y recoge la ficha.</td><td><span class="pt">25</span></td></tr><tr><td><div class="nm"><img src="companero-tutor.jpg" alt="" loading="lazy"><div><strong>Compañero tutor</strong><small>Cooperación</small></div></div></td><td>Competencia social y cooperación: ayuda entre iguales.</td><td><b>Qué hay que hacer:</b> explicar un ejercicio a un compañero o compañera que lo necesita.<br><b>Cómo se comprueba:</b> el compañero ayudado firma una tarjeta de ayuda y el tutor o tutora la recoge.</td><td><span class="pt">20</span></td></tr></table></div></div></details>
+
+<details class="acc" open><summary>🎁 Las 2 recompensas</summary><div><div class="tblw"><table class="tbl"><tr><th>Recompensa</th><th>Justificación pedagógica</th><th>Descripción</th><th>Puntos</th></tr><tr><td><div class="nm"><img src="tu-eliges-la-tutoria.jpg" alt="" loading="lazy"><div><strong>Tú eliges la tutoría</strong><small>Refuerzo positivo</small></div></div></td><td>Se añade algo agradable: protagonismo y capacidad de decisión, lo que refuerza el esfuerzo sostenido.</td><td>El alumno o alumna elige la dinámica o la actividad de una sesión de tutoría, dentro de unas opciones acordadas con el tutor o tutora.</td><td><span class="pt">50</span></td></tr><tr><td><div class="nm"><img src="pase-de-respiro.jpg" alt="" loading="lazy"><div><strong>Pase de respiro</strong><small>Refuerzo negativo</small></div></div></td><td>Se retira algo molesto, una tarea para casa, lo que refuerza la constancia en los logros.</td><td>El alumno o alumna se libra de una tarea de casa a su elección, previo acuerdo con el profesorado de la materia.</td><td><span class="pt">60</span></td></tr></table></div></div></details>
+
+<details class="acc" open><summary>🃏 Mis cartas de Hearthcards</summary><div>
+<div class="cartas2">
+<figure><img src="carta-explorador-del-futuro.png" alt="Carta de logro Explorador del futuro, 25 puntos" loading="lazy"><span class="pill l">Logro · 25 puntos</span></figure>
+<figure><img src="carta-pase-de-respiro.png" alt="Carta de recompensa Pase de respiro, 60 puntos" loading="lazy"><span class="pill r">Recompensa · 60 puntos</span></figure>
+</div></div></details>
+
+<details class="acc"><summary>📊 Hoja de seguimiento (ejemplo con alumnado ficticio)</summary><div><p>El tutor o tutora lleva esta hoja con el nombre del alumno o alumna, los logros conseguidos y por conseguir, y los puntos obtenidos. Así se comprueba de forma objetiva quién ha realizado cada logro.</p>
+<table><tr><th>Alumno/a</th><th>Logros conseguidos</th><th>Logros por conseguir</th><th>Puntos</th><th>Canje</th></tr>
+<tr><td>Hugo R.</td><td>Agenda al día (1) · Compañero tutor (1)</td><td>Plan de estudio · Explorador del futuro</td><td>35</td><td>—</td></tr>
+<tr><td>Lucía M.</td><td>Agenda al día (2) · Plan de estudio (1)</td><td>Explorador del futuro · Compañero tutor</td><td>50</td><td>Puede canjear «Tú eliges la tutoría» (50)</td></tr>
+<tr><td>Noa P.</td><td>Agenda al día · Plan de estudio · Explorador del futuro · Compañero tutor</td><td>—</td><td>80</td><td>Canjeado: «Pase de respiro» (−60). Saldo: 20</td></tr></table></div></details>
+
+<details class="acc"><summary>💬 Feedback y límites</summary><div><p>Cada logro tiene una prueba concreta, y el tutor o tutora da un feedback breve, centrado en la tarea y no en la persona, indicando cómo mejorarla si no se alcanza (por ejemplo: «a tu horario le falta la duración de cada sesión»). El feedback es continuo, porque cada logro funciona como un micrologro que se va coleccionando a lo largo del curso.</p><p>Las recompensas fomentan sobre todo la motivación extrínseca. Para compensarlo, cada logro trabaja una habilidad útil por sí misma y la hoja de seguimiento no es competitiva.</p></div></details>
+
+<details class="acc"><summary>📚 Bibliografía</summary><div><p>Deterding, S., Dixon, D., Khaled, R. y Nacke, L. (2011). From game design elements to gamefulness: Defining “gamification”. En <i>Proceedings of the 15th International Academic MindTrek Conference</i> (pp. 9–15). ACM. <a href="https://doi.org/10.1145/2181037.2181040" target="_blank" rel="noopener">https://doi.org/10.1145/2181037.2181040</a></p><p>Hearthcards. (s. f.). <i>Hearthstone card maker</i> [Aplicación web]. <a href="https://www.hearthcards.net/" target="_blank" rel="noopener">https://www.hearthcards.net/</a></p></div></details>
+
 <div class="pn"><a href="actividad-1.html">← Actividad 1</a><a href="actividad-3.html">Actividad 3 →</a></div>
 </div>
 </main>
