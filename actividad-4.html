@@ -118,6 +118,26 @@ details.acc li,details.acc p{color:var(--mut);font-size:.95rem}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .ok{border-left:5px solid var(--t);padding-left:12px}.no{border-left:5px solid var(--co);padding-left:12px}
 .todo{background:#fff6dc;border:2px dashed #f0a500;border-radius:12px;padding:8px 12px;color:#7a5200!important}
+
+.tblw{overflow-x:auto;border:2px solid var(--line);border-radius:18px;background:#fff;margin:14px 0}
+.tbl{width:100%;min-width:680px;border-collapse:collapse;display:table;font-size:.93rem}
+.tbl th{background:#f6f2ff;color:var(--v);font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;border:0;border-bottom:2px solid var(--line);padding:10px 14px}
+.tbl td{border:0;border-top:1px solid var(--line);padding:14px;vertical-align:middle;color:var(--mut)}
+.tbl tr:first-child td{border-top:0}
+.tbl td b{color:var(--ink)}
+.nm{display:flex;align-items:center;gap:12px;min-width:170px}
+.nm img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 0 0 2px var(--line),0 4px 10px #7c5cff22;flex:none}
+.nm strong{display:block;color:var(--ink);font-size:1rem;line-height:1.2}
+.nm small{color:var(--co);font-weight:800;font-size:.72rem;text-transform:uppercase;letter-spacing:.04em}
+.pt{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--v);color:#fff;font-weight:900;box-shadow:0 4px 0 #5a3fd6}
+.tbl td:last-child,.tbl th:last-child{text-align:center}
+.cartas2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,440px));gap:40px;justify-content:center;margin:22px 0 8px}
+.cartas2 figure{margin:0;text-align:center}
+.cartas2 img{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 18px #2b23505a)}
+.pill{display:inline-block;margin-top:14px;padding:5px 16px;border-radius:99px;font-size:.78rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.pill.l{background:#efe9ff;color:var(--v)}.pill.r{background:#ffe1e8;color:#d93b62}
+
+.vid{display:block;width:100%;max-width:960px;aspect-ratio:16/9;margin:14px auto 6px;border-radius:18px;border:2px solid var(--line);background:#000}
 </style>
 </head>
 <body>
@@ -132,8 +152,29 @@ details.acc li,details.acc p{color:var(--mut);font-size:.95rem}
 <div class="acthead" style="margin-top:10px"><span class="num">04</span><div><span class="tag g">Clase invertida</span><h1 style="font-size:clamp(1.6rem,4vw,2.4rem)"><span class="grad">🎬 Flipped Classroom</span></h1></div></div>
 </div>
 <div class="card act rv">
-<div class="fichas"><div class="fi"><b>🎯 Enfoque</b>Clase invertida</div></div>
-<div class="pend">🚧 Esta actividad está en preparación. Aquí aparecerá cuando esté terminada.</div>
+<div class="fichas">
+<div class="fi"><b>👥 Destinatarios</b>Alumnado de 2.º de ESO</div>
+<div class="fi"><b>📚 Tema</b>Técnicas de estudio</div>
+<div class="fi"><b>🎬 Formato</b>Vídeo para flipped classroom · 8 min 56 s</div>
+<div class="fi"><b>🖥️ Apoyo visual</b>Presentación de 14 diapositivas</div>
+</div>
+
+<details class="acc" open><summary>📋 Qué pedía la práctica</summary><div><ul><li>Crear un vídeo adecuado como recurso para una flipped classroom.</li><li>Aparecer en el vídeo: no hace falta todo el tiempo, pero debe verse la cara.</li><li>Usar apoyo visual, por ejemplo una presentación sobre la que ir explicando.</li></ul></div></details>
+
+<details class="acc" open><summary>🔄 La metodología flipped classroom</summary><div><p>La flipped classroom o clase invertida es un enfoque en el que el alumnado ve en casa, antes de la clase, vídeos o lecturas sobre el tema, y el tiempo en el aula se dedica a hacer ejercicios, resolver dudas y trabajar en grupo (Al-Samarraie et al., 2020; Bishop y Verleger, 2013).</p><ul><li>Cada estudiante aprende el contenido a su propio ritmo y puede pausar o repetir el vídeo.</li><li>El profesorado deja de ser solo transmisor de contenidos y pasa a guiar el aprendizaje durante la clase.</li><li>El guion del vídeo se organiza en una introducción, una parte principal con ejemplos y un cierre con resumen, evaluación y una llamada a la acción.</li></ul></div></details>
+
+<details class="acc" open><summary>▶️ Mi vídeo: ¿Por qué se te olvida lo que estudias?</summary><div>
+<video class="vid" controls preload="metadata" playsinline src="video-tecnicas-de-estudio.mp4">Tu navegador no puede reproducir el vídeo. <a href="video-tecnicas-de-estudio.mp4">Descárgalo aquí</a>.</video>
+<p>El vídeo explica cómo funciona la memoria y cómo estudiar mejor. Va dirigido a 2.º de ESO y se ve en casa antes de la clase.</p></div></details>
+
+<details class="acc"><summary>🧩 Estructura del vídeo</summary><div><ul><li><b>Introducción:</b> una situación cercana (¡me lo sabía ayer!) y el plan del vídeo, con lo que se podrá hacer al terminar.</li><li><b>Parte 1:</b> los tres almacenes de la memoria (sensorial, de trabajo y duradera), con una primera pausa para memorizar una serie de números.</li><li><b>Parte 2:</b> la curva del olvido y cómo los repasos la aplanan.</li><li><b>Parte 3:</b> tres técnicas de estudio (recuperación, repasos repartidos y dar sentido a lo que se estudia), con una segunda pausa de tres preguntas.</li><li><b>Cierre:</b> resumen de tres ideas, un cuestionario de 3 preguntas y un reto: diseñar un calendario de repasos para dos semanas y traer una pregunta a clase.</li></ul></div></details>
+
+<details class="acc" open><summary>📎 Archivos descargables</summary><div>
+<div class="btns"><a class="btn o" href="diapositivas-tecnicas-de-estudio.pdf" target="_blank" rel="noopener">Diapositivas del vídeo (PDF)</a></div>
+</div></details>
+
+<details class="acc"><summary>📚 Bibliografía</summary><div><p>Al-Samarraie, H., Shamsuddin, A. y Alzahrani, A. I. (2020). A flipped classroom model in higher education: A review of the evidence across disciplines. <i>Educational Technology Research and Development, 68</i>(3), 1017–1051. <a href="https://doi.org/10.1007/s11423-020-09718-9" target="_blank" rel="noopener">https://doi.org/10.1007/s11423-020-09718-9</a></p><p>Atkinson, R. C. y Shiffrin, R. M. (1968). Human memory: A proposed system and its control processes. En K. W. Spence y J. T. Spence (Eds.), <i>The psychology of learning and motivation</i> (Vol. 2, pp. 89–195). Academic Press.</p><p>Bergmann, J. y Sams, A. (2012). <i>Flip your classroom: Reach every student in every class every day</i>. International Society for Technology in Education.</p><p>Bishop, J. L. y Verleger, M. A. (2013). The flipped classroom: A survey of the research. En <i>2013 ASEE Annual Conference &amp; Exposition</i> (pp. 23.1200.1–23.1200.18). American Society for Engineering Education. <a href="https://doi.org/10.18260/1-2--22585" target="_blank" rel="noopener">https://doi.org/10.18260/1-2--22585</a></p><p>Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J. y Willingham, D. T. (2013). Improving students’ learning with effective learning techniques. <i>Psychological Science in the Public Interest, 14</i>(1), 4–58.</p><p>Ebbinghaus, H. (1885). <i>Über das Gedächtnis</i>. Duncker &amp; Humblot.</p><p>Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. <i>Psychological Review, 63</i>(2), 81–97.</p></div></details>
+
 <div class="pn"><a href="actividad-3.html">← Actividad 3</a><a href="ia.html">Uso de la IA →</a></div>
 </div>
 </main>
