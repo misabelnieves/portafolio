@@ -118,6 +118,31 @@ details.acc li,details.acc p{color:var(--mut);font-size:.95rem}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .ok{border-left:5px solid var(--t);padding-left:12px}.no{border-left:5px solid var(--co);padding-left:12px}
 .todo{background:#fff6dc;border:2px dashed #f0a500;border-radius:12px;padding:8px 12px;color:#7a5200!important}
+
+.tblw{overflow-x:auto;border:2px solid var(--line);border-radius:18px;background:#fff;margin:14px 0}
+.tbl{width:100%;min-width:680px;border-collapse:collapse;display:table;font-size:.93rem}
+.tbl th{background:#f6f2ff;color:var(--v);font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;border:0;border-bottom:2px solid var(--line);padding:10px 14px}
+.tbl td{border:0;border-top:1px solid var(--line);padding:14px;vertical-align:middle;color:var(--mut)}
+.tbl tr:first-child td{border-top:0}
+.tbl td b{color:var(--ink)}
+.nm{display:flex;align-items:center;gap:12px;min-width:170px}
+.nm img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 0 0 2px var(--line),0 4px 10px #7c5cff22;flex:none}
+.nm strong{display:block;color:var(--ink);font-size:1rem;line-height:1.2}
+.nm small{color:var(--co);font-weight:800;font-size:.72rem;text-transform:uppercase;letter-spacing:.04em}
+.pt{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--v);color:#fff;font-weight:900;box-shadow:0 4px 0 #5a3fd6}
+.tbl td:last-child,.tbl th:last-child{text-align:center}
+.cartas2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,440px));gap:40px;justify-content:center;margin:22px 0 8px}
+.cartas2 figure{margin:0;text-align:center}
+.cartas2 img{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 18px #2b23505a)}
+.pill{display:inline-block;margin-top:14px;padding:5px 16px;border-radius:99px;font-size:.78rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.pill.l{background:#efe9ff;color:var(--v)}.pill.r{background:#ffe1e8;color:#d93b62}
+
+.recur{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:22px;align-items:center;margin:14px 0}
+.recur img{width:100%;height:auto;border-radius:16px;border:2px solid var(--line);background:#fff}
+.btns{margin-top:6px}
+.btns .btn{margin:6px 10px 0 0}
+.mini{width:100%;min-width:0!important}
+@media(max-width:760px){.recur{grid-template-columns:1fr}.recur img{max-width:260px;justify-self:center}}
 </style>
 </head>
 <body>
@@ -132,8 +157,36 @@ details.acc li,details.acc p{color:var(--mut);font-size:.95rem}
 <div class="acthead" style="margin-top:10px"><span class="num">03</span><div><span class="tag g">Evaluación formativa en tiempo real</span><h1 style="font-size:clamp(1.6rem,4vw,2.4rem)"><span class="grad">📱 BYOD · Socrative</span></h1></div></div>
 </div>
 <div class="card act rv">
-<div class="fichas"><div class="fi"><b>🎯 Enfoque</b>Evaluación formativa en tiempo real</div><div class="fi"><b>🛠️ Herramienta</b>Socrative</div></div>
-<div class="pend">🚧 Esta actividad está en preparación. Aquí aparecerá cuando esté terminada.</div>
+<div class="fichas">
+<div class="fi"><b>📝 Test</b>Gestión de emociones</div>
+<div class="fi"><b>🛠️ Herramienta</b>Socrative</div>
+<div class="fi"><b>🎯 Enfoque</b>Evaluación formativa en tiempo real</div>
+<div class="fi"><b>❓ Preguntas</b>10: 9 puntuables y 1 abierta sin puntuar</div>
+<div class="fi"><b>🔑 Nombre de sala</b>ISABELNIEVES</div>
+</div>
+
+<div class="btns"><a class="btn" href="https://api.socrative.com/rc/nBJCW8" target="_blank" rel="noopener">Hacer el test en Socrative</a></div>
+
+<details class="acc" open><summary>📋 Qué pedía la práctica</summary><div><ul><li>Crear en Socrative un test de evaluación formativa con preguntas tipo test y de respuesta corta.</li><li>Incluir al menos una pregunta con respuesta correcta marcada, una con imagen y una con explicación.</li><li>Entregar el código SOC o el enlace para compartir, el test en PDF para imprimir, un informe con al menos 2 respuestas (Excel o PDF) y el informe individual de un alumno en PDF.</li></ul></div></details>
+
+<details class="acc" open><summary>🚪 Cómo se accede al test</summary><div>
+<div class="recur"><div><ul><li>Entrando en <b>gosocrative.com</b> e introduciendo el nombre de sala <b>ISABELNIEVES</b>.</li><li>Escaneando el código QR de la sala.</li><li>Abriendo el enlace para compartir: <a href="https://api.socrative.com/rc/nBJCW8" target="_blank" rel="noopener">https://api.socrative.com/rc/nBJCW8</a></li></ul><p>Cada alumno o alumna responde desde su propio dispositivo (modelo BYOD) y el profesorado recibe las respuestas en tiempo real.</p></div>
+<img src="socrative-qr.png" alt="Código QR de la sala ISABELNIEVES en Socrative" loading="lazy"></div>
+</div></details>
+
+<details class="acc" open><summary>❓ Las 10 preguntas del test</summary><div><div class="tblw"><table class="tbl"><tr><th>Pregunta</th><th>Tipo</th><th>Respuesta correcta</th><th>Acierto en clase</th><th>Puntos</th></tr><tr><td><strong style="color:var(--ink)">1.</strong> ¿Cuál de estas es una emoción básica?</td><td>Test</td><td>Alegría</td><td>50 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">2.</strong> Las emociones desagradables, como el miedo, no sirven para nada.</td><td>Verdadero / falso</td><td>Falso</td><td>100 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">3.</strong> Observa la imagen. ¿Qué emoción expresa? (una palabra)</td><td>Respuesta corta, con imagen</td><td>Ira · Enfado</td><td>100 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">4.</strong> Escribe una función útil del miedo.</td><td>Respuesta corta</td><td>Nos protege · Nos prepara para huir</td><td>100 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">5.</strong> Un compañero rompe tu trabajo y sientes mucha rabia. ¿Qué haces primero?</td><td>Test</td><td>Respirar y calmarme antes de hablar con él</td><td>50 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">6.</strong> Sentir ira y comportarse de forma agresiva es lo mismo.</td><td>Verdadero / falso</td><td>Falso</td><td>50 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">7.</strong> ¿Qué emoción suele sentirse tras perder algo importante? (una palabra)</td><td>Respuesta corta</td><td>Tristeza</td><td>100 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">8.</strong> Antes de un examen notas "mariposas en el estómago". Es...</td><td>Test</td><td>Una reacción física de los nervios</td><td>100 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">9.</strong> ¿Cuáles de estas son técnicas de regulación emocional? (Marca todas las correctas)</td><td>Test, varias correctas</td><td>Hablar con alguien de confianza · Respiración diafragmática · Pedir un momento para calmarme antes de responder</td><td>50 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">10.</strong> Completa con tus palabras: "Me siento ___ cuando ___ y necesito ___".</td><td>Respuesta corta, abierta</td><td>Sin respuesta correcta</td><td>—</td><td><span class="pt">0</span></td></tr></table></div>
+<p>El "acierto en clase" sale del informe de clase con dos alumnos. En las preguntas de respuesta corta se indican las respuestas que el informe da por válidas.</p></div></details>
+
+<details class="acc" open><summary>📊 Resultados del informe de clase</summary><div><div class="tblw"><table class="tbl mini"><tr><th>Alumno/a</th><th>Puntuación</th><th>Aciertos</th></tr>
+<tr><td><strong style="color:var(--ink)">Alumno 1</strong></td><td>66,67 %</td><td><span class="pt">6</span></td></tr>
+<tr><td><strong style="color:var(--ink)">Alumno 2</strong></td><td>88,89 %</td><td><span class="pt">8</span></td></tr>
+<tr><td><strong style="color:var(--ink)">Media de la clase</strong></td><td>77,78 %</td><td><span class="pt">7</span></td></tr></table></div>
+<p>Las preguntas 2, 3, 4, 7 y 8 las acertaron los dos alumnos. Las preguntas 1, 5, 6 y 9 las acertó solo uno de ellos.</p></div></details>
+
+<details class="acc" open><summary>📎 Archivos de la práctica</summary><div>
+<div class="btns"><a class="btn o" href="socrative-test-gestion-de-emociones.pdf" target="_blank" rel="noopener">Test para imprimir (PDF)</a><a class="btn o" href="socrative-informe-clase.xlsx" download>Informe de clase (Excel)</a><a class="btn o" href="socrative-informe-alumno-1.pdf" target="_blank" rel="noopener">Informe individual del Alumno 1 (PDF)</a></div>
+</div></details>
+
 <div class="pn"><a href="actividad-2.html">← Actividad 2</a><a href="actividad-4.html">Actividad 4 →</a></div>
 </div>
 </main>
