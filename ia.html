@@ -118,6 +118,20 @@ details.acc li,details.acc p{color:var(--mut);font-size:.95rem}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .ok{border-left:5px solid var(--t);padding-left:12px}.no{border-left:5px solid var(--co);padding-left:12px}
 .todo{background:#fff6dc;border:2px dashed #f0a500;border-radius:12px;padding:8px 12px;color:#7a5200!important}
+
+.tblw{overflow-x:auto;border:2px solid var(--line);border-radius:18px;background:#fff;margin:14px 0;position:relative;z-index:1}
+.tbl{width:100%;min-width:680px;border-collapse:collapse;display:table;font-size:.93rem}
+.tbl th{background:#f6f2ff;color:var(--v);font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;border:0;border-bottom:2px solid var(--line);padding:10px 14px}
+.tbl td{border:0;border-top:1px solid var(--line);padding:14px;vertical-align:top;color:var(--mut)}
+.tbl tr:first-child td{border-top:0}
+.tbl td strong{color:var(--ink)}
+.pr{background:#f6f2ff;border-left:5px solid var(--v);border-radius:10px;padding:8px 12px;margin:0 0 8px;color:var(--ink);font-size:.9rem}
+.pr:last-child{margin-bottom:0}
+.pt{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--v);color:#fff;font-weight:900;box-shadow:0 4px 0 #5a3fd6}
+.tbl td:last-child,.tbl th:last-child{text-align:center}
+.pgrp{font-weight:800;color:var(--v);margin:16px 0 6px}
+.lv li{margin:.5em 0}
+.fichas{position:relative;z-index:1}
 </style>
 </head>
 <body>
@@ -131,12 +145,41 @@ details.acc li,details.acc p{color:var(--mut);font-size:.95rem}
 <h1><span class="grad">Uso de la IA</span></h1>
 <p class="sub">Declaración de uso, herramientas y reflexión.</p>
 </div>
-<div class="grid">
-<div class="card rv"><span class="big">📌</span><h3>Nivel autorizado</h3><div class="pend">Aquí irá el nivel de uso de IA que autoriza la asignatura.</div></div>
-<div class="card rv"><span class="big">🧰</span><h3>Herramientas utilizadas</h3><div class="pend">Aquí irá la lista de herramientas de IA que he usado, para qué y en qué parte del trabajo.</div></div>
-<div class="card rv"><span class="big">💭</span><h3>Mi reflexión</h3><div class="pend">Aquí irá lo que he aprendido sobre el uso de la IA y cómo he revisado lo que genera.</div></div>
+<div class="fichas rv" style="position:relative;z-index:1">
+<div class="fi"><b>Estudiante</b>María Isabel Nieves Solís</div>
+<div class="fi"><b>Asignatura</b>Tecnologías Aplicadas a las Didácticas Específicas</div>
+<div class="fi"><b>Trabajo</b>Portafolio digital</div>
+<div class="fi"><b>Nivel TAIA autorizado</b>4</div>
+<div class="fi"><b>Nivel TAIA declarado</b>4</div>
 </div>
-<div class="card rv" style="margin-top:16px"><h3>Declaración</h3><p>Declaro que el uso de inteligencia artificial descrito se ajusta al nivel autorizado y que soy responsable del contenido final del trabajo.</p></div>
+
+<div class="card rv" style="margin-top:16px"><h3>Nivel 4 · IA como herramienta principal de producción</h3>
+<p>La inteligencia artificial se ha utilizado en diferentes fases de elaboración del portafolio, tanto para el desarrollo de la página web como para la preparación de actividades y la creación de recursos visuales. Dependiendo de la tarea, he recurrido a distintas herramientas para obtener ideas, mejorar contenidos, generar imágenes y desarrollar materiales. A continuación, se detalla su utilización y se incluyen algunos ejemplos de las instrucciones proporcionadas.</p></div>
+
+<div class="card rv" style="margin-top:16px"><h3>Uso de las herramientas de IA</h3>
+<div class="tblw"><table class="tbl"><tr><th>Herramienta</th><th>Uso realizado</th><th>Apartado</th><th>Nivel TAIA</th></tr><tr><td><strong>Claude (Anthropic)</strong></td><td>Desarrollo de la página web mediante HTML, CSS y JavaScript, incluyendo la estructura, el diseño visual, las animaciones y la adaptación a dispositivos móviles. También proporcionó ayuda para publicarla en GitHub Pages.</td><td>Web completa</td><td><span class="pt">4</span></td></tr><tr><td><strong>ChatGPT (OpenAI)</strong></td><td>Propuesta de ideas para la creación del Padlet y elaboración de un primer borrador con las instrucciones de la actividad.</td><td>Actividad 1</td><td><span class="pt">3</span></td></tr><tr><td><strong>Gemini (Google)</strong></td><td>Creación de una ilustración de mi retrato a partir de una fotografía y generación de los seis personajes utilizados en las tarjetas de logros y recompensas.</td><td>Portada y Actividad 2</td><td><span class="pt">4</span></td></tr><tr><td><strong>Claude (Anthropic)</strong></td><td>Revisión y mejora de la redacción de los textos de la actividad y adaptación de sus contenidos para incorporarlos a las tablas de la página web.</td><td>Actividad 2</td><td><span class="pt">3</span></td></tr><tr><td><strong>Ninguna</strong></td><td>No se han utilizado herramientas de inteligencia artificial para la elaboración de esta actividad.</td><td>Actividad 3</td><td>—</td></tr><tr><td><strong>Claude (Anthropic)</strong></td><td>Desarrollo de una presentación sobre técnicas de estudio a partir de una idea propia, utilizando la herramienta para elaborar y organizar el contenido y darle forma visual.</td><td>Actividad 4</td><td><span class="pt">4</span></td></tr></table></div></div>
+
+<div class="card rv" style="margin-top:16px"><h3>Ejemplos de instrucciones (prompts) utilizadas</h3>
+<p>Los siguientes ejemplos representan el tipo de indicaciones que he proporcionado a las herramientas durante el desarrollo del trabajo:</p>
+<div class="pgrp">Actividad 1. Creación del Padlet (ChatGPT)</div>
+<div class="pr">Necesito preparar una actividad para 2.º de ESO relacionada con la educación emocional y la autorregulación. Propón ideas para organizar un Padlet en el que el alumnado pueda identificar diferentes emociones, compartir situaciones cotidianas y proponer estrategias para gestionarlas. También necesito un borrador de las instrucciones que deberán seguir los estudiantes para participar.</div>
+<div class="pgrp">Actividad 2. Recursos visuales y redacción (Gemini y Claude)</div>
+<div class="pr">Crea una ilustración a partir de esta fotografía, manteniendo mis rasgos reconocibles, pero utilizando un estilo ilustrado que pueda encajar en la portada de un portafolio académico.</div>
+<div class="pr">Genera seis personajes ilustrados diferentes que puedan utilizarse en unas tarjetas de logros y recompensas. Quiero que tengan un estilo visual coherente entre sí y que resulten adecuados para un contexto educativo.</div>
+<div class="pr">Revisa la redacción de este texto para que sea más clara y natural, sin cambiar su significado. Después, organiza la información para que pueda incorporarla en una tabla de mi página web.</div>
+<div class="pgrp">Desarrollo de la página web (Claude)</div>
+<div class="pr">Quiero crear un portafolio digital académico, con una estética minimalista y una estructura clara. Desarrolla la página utilizando HTML, CSS y JavaScript. Me gustaría incorporar animaciones, elementos visuales y una navegación sencilla, manteniendo un diseño que también funcione correctamente en dispositivos móviles.</div>
+<div class="pgrp">Actividad 4. Elaboración de la presentación (Claude)</div>
+<div class="pr">Quiero desarrollar una presentación sobre técnicas de estudio dirigida al alumnado. Ayúdame a convertir esta idea en una presentación organizada, con explicaciones claras sobre diferentes técnicas de estudio, ejemplos prácticos y recomendaciones para mejorar la organización y el aprendizaje. Quiero que tenga una estructura coherente, un diseño visual atractivo y que resulte fácil de comprender para los estudiantes.</div>
+</div>
+
+<details class="acc rv" style="margin-top:16px"><summary>Significado de los niveles TAIA</summary><div><p>Los niveles utilizados se corresponden con las definiciones recogidas en el artículo 4 de la normativa:</p><ul class="lv"><li><b>Nivel 2 · IA como apoyo instrumental:</b> utilización de la inteligencia artificial para tareas complementarias, como traducciones, correcciones, consultas o elaboración de esquemas, manteniendo el estudiante la autoría del contenido principal.</li><li><b>Nivel 3 · IA para estructura y desarrollo parcial:</b> participación de la IA en la organización del trabajo o en la elaboración de determinados apartados, que después son revisados y modificados por el estudiante.</li><li><b>Nivel 4 · IA como herramienta principal de producción:</b> generación de una parte importante del contenido mediante inteligencia artificial, con el estudiante como responsable de supervisar, editar y comprobar el resultado.</li></ul><p><i>Fuente: Normativa de Uso de Inteligencia Artificial en Trabajos Académicos, art. 4. Facultad de Educación, Universidad Camilo José Cela (2026).</i></p></div></details>
+
+<details class="acc rv" open><summary>Proceso de utilización de la IA</summary><div><p>Durante la elaboración del portafolio, he seguido un proceso en el que la inteligencia artificial ha servido como herramienta para desarrollar y mejorar diferentes partes del trabajo:</p><ul class="lv"><li>He partido de mis propias ideas y de los objetivos de cada actividad para orientar las respuestas y propuestas de las herramientas.</li><li>He proporcionado instrucciones concretas y, cuando ha sido necesario, he realizado varias peticiones hasta conseguir resultados que se ajustaran a lo que buscaba.</li><li>He revisado los textos, imágenes y materiales generados antes de incorporarlos al portafolio, realizando cambios cuando no se correspondían con mis indicaciones.</li><li>He seleccionado y adaptado los recursos obtenidos teniendo en cuenta la finalidad educativa y el diseño general del proyecto.</li><li>He decidido en qué actividades utilizar estas herramientas y en cuáles realizar el trabajo sin recurrir a ellas, como ha ocurrido en la Actividad 3.</li></ul></div></details>
+
+<details class="acc rv" open><summary>Reflexión personal</summary><div><p>La elaboración de este portafolio me ha permitido experimentar con distintas herramientas de inteligencia artificial y descubrir que pueden utilizarse de muchas maneras diferentes dentro de un mismo proyecto. Al principio, mi principal dificultad fue aprender a transmitir con claridad lo que quería conseguir, especialmente en el desarrollo de la página web, donde fueron necesarias varias indicaciones y modificaciones hasta llegar al resultado deseado.</p><p>También he comprobado que la IA puede facilitar la creación de recursos que, de otra manera, habrían requerido más tiempo o conocimientos técnicos. Sin embargo, considero que el resultado depende en gran medida de las decisiones que se toman durante el proceso y de la capacidad para valorar y seleccionar las propuestas que ofrece.</p><p>Esta experiencia me ha ayudado a ampliar mi visión sobre la aplicación de la tecnología en la educación. Como futura docente, considero importante conocer estas herramientas y aprender a integrarlas en el aula de manera que favorezcan la creatividad, la participación y el aprendizaje, sin perder de vista el papel del profesorado en el diseño y la orientación de las actividades.</p></div></details>
+
+<div class="card rv" style="margin-top:16px"><h3>Declaración de responsabilidad</h3><p>Declaro que el uso de inteligencia artificial recogido en este apartado se corresponde con el nivel autorizado para la actividad y que asumo la responsabilidad sobre la revisión, selección y contenido final del portafolio presentado.</p></div>
 </main>
 <footer>© 2026 María Isabel Nieves Solís · <a href="mailto:marisanievessolis@gmail.com">marisanievessolis@gmail.com</a></footer>
 <script>

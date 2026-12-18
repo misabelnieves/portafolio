@@ -137,12 +137,6 @@ details.acc li,details.acc p{color:var(--mut);font-size:.95rem}
 .pill{display:inline-block;margin-top:14px;padding:5px 16px;border-radius:99px;font-size:.78rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
 .pill.l{background:#efe9ff;color:var(--v)}.pill.r{background:#ffe1e8;color:#d93b62}
 
-.recur{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:22px;align-items:center;margin:14px 0}
-.recur img{width:100%;height:auto;border-radius:16px;border:2px solid var(--line);background:#fff}
-.btns{margin-top:6px}
-.btns .btn{margin:6px 10px 0 0}
-.mini{width:100%;min-width:0!important}
-@media(max-width:760px){.recur{grid-template-columns:1fr}.recur img{max-width:260px;justify-self:center}}
 </style>
 </head>
 <body>
@@ -169,23 +163,15 @@ details.acc li,details.acc p{color:var(--mut);font-size:.95rem}
 
 <details class="acc" open><summary>📋 Qué pedía la práctica</summary><div><ul><li>Crear en Socrative un test de evaluación formativa con preguntas tipo test y de respuesta corta.</li><li>Incluir al menos una pregunta con respuesta correcta marcada, una con imagen y una con explicación.</li><li>Entregar el código SOC o el enlace para compartir, el test en PDF para imprimir, un informe con al menos 2 respuestas (Excel o PDF) y el informe individual de un alumno en PDF.</li></ul></div></details>
 
-<details class="acc" open><summary>🚪 Cómo se accede al test</summary><div>
-<div class="recur"><div><ul><li>Entrando en <b>gosocrative.com</b> e introduciendo el nombre de sala <b>ISABELNIEVES</b>.</li><li>Escaneando el código QR de la sala.</li><li>Abriendo el enlace para compartir: <a href="https://api.socrative.com/rc/nBJCW8" target="_blank" rel="noopener">https://api.socrative.com/rc/nBJCW8</a></li></ul><p>Cada alumno o alumna responde desde su propio dispositivo (modelo BYOD) y el profesorado recibe las respuestas en tiempo real.</p></div>
-<img src="socrative-qr.png" alt="Código QR de la sala ISABELNIEVES en Socrative" loading="lazy"></div>
-</div></details>
+<details class="acc" open><summary>📱 El método BYOD</summary><div><p>BYOD son las siglas de "Bring Your Own Device" ("trae tu propio dispositivo"). Consiste en que el alumnado use en clase su propio móvil, tableta u ordenador como herramienta de aprendizaje, en lugar de prohibirlos.</p><ul><li>Si alguien no tiene dispositivo, el centro puede prestarle uno, lo que ayuda a reducir la brecha digital por motivos económicos.</li><li>Una de sus aplicaciones es la evaluación formativa en tiempo real: el profesorado envía preguntas a los dispositivos, el alumnado recibe feedback inmediato y el profesorado ve las respuestas al momento.</li><li>Socrative es gratuita y admite preguntas de test, verdadero o falso, respuesta corta y enunciados con imagen. Se puede usar en modo examen, ejercicio individual o juego colaborativo, y al terminar genera un informe de la clase.</li></ul></div></details>
 
-<details class="acc" open><summary>❓ Las 10 preguntas del test</summary><div><div class="tblw"><table class="tbl"><tr><th>Pregunta</th><th>Tipo</th><th>Respuesta correcta</th><th>Acierto en clase</th><th>Puntos</th></tr><tr><td><strong style="color:var(--ink)">1.</strong> ¿Cuál de estas es una emoción básica?</td><td>Test</td><td>Alegría</td><td>50 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">2.</strong> Las emociones desagradables, como el miedo, no sirven para nada.</td><td>Verdadero / falso</td><td>Falso</td><td>100 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">3.</strong> Observa la imagen. ¿Qué emoción expresa? (una palabra)</td><td>Respuesta corta, con imagen</td><td>Ira · Enfado</td><td>100 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">4.</strong> Escribe una función útil del miedo.</td><td>Respuesta corta</td><td>Nos protege · Nos prepara para huir</td><td>100 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">5.</strong> Un compañero rompe tu trabajo y sientes mucha rabia. ¿Qué haces primero?</td><td>Test</td><td>Respirar y calmarme antes de hablar con él</td><td>50 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">6.</strong> Sentir ira y comportarse de forma agresiva es lo mismo.</td><td>Verdadero / falso</td><td>Falso</td><td>50 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">7.</strong> ¿Qué emoción suele sentirse tras perder algo importante? (una palabra)</td><td>Respuesta corta</td><td>Tristeza</td><td>100 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">8.</strong> Antes de un examen notas "mariposas en el estómago". Es...</td><td>Test</td><td>Una reacción física de los nervios</td><td>100 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">9.</strong> ¿Cuáles de estas son técnicas de regulación emocional? (Marca todas las correctas)</td><td>Test, varias correctas</td><td>Hablar con alguien de confianza · Respiración diafragmática · Pedir un momento para calmarme antes de responder</td><td>50 %</td><td><span class="pt">1</span></td></tr><tr><td><strong style="color:var(--ink)">10.</strong> Completa con tus palabras: "Me siento ___ cuando ___ y necesito ___".</td><td>Respuesta corta, abierta</td><td>Sin respuesta correcta</td><td>—</td><td><span class="pt">0</span></td></tr></table></div>
-<p>El "acierto en clase" sale del informe de clase con dos alumnos. En las preguntas de respuesta corta se indican las respuestas que el informe da por válidas.</p></div></details>
-
-<details class="acc" open><summary>📊 Resultados del informe de clase</summary><div><div class="tblw"><table class="tbl mini"><tr><th>Alumno/a</th><th>Puntuación</th><th>Aciertos</th></tr>
-<tr><td><strong style="color:var(--ink)">Alumno 1</strong></td><td>66,67 %</td><td><span class="pt">6</span></td></tr>
-<tr><td><strong style="color:var(--ink)">Alumno 2</strong></td><td>88,89 %</td><td><span class="pt">8</span></td></tr>
-<tr><td><strong style="color:var(--ink)">Media de la clase</strong></td><td>77,78 %</td><td><span class="pt">7</span></td></tr></table></div>
-<p>Las preguntas 2, 3, 4, 7 y 8 las acertaron los dos alumnos. Las preguntas 1, 5, 6 y 9 las acertó solo uno de ellos.</p></div></details>
+<details class="acc" open><summary>🚪 Cómo se accede al test</summary><div><ul><li>Entrando en <b>gosocrative.com</b> e introduciendo el nombre de sala <b>ISABELNIEVES</b>.</li><li>Abriendo el enlace para compartir: <a href="https://api.socrative.com/rc/nBJCW8" target="_blank" rel="noopener">https://api.socrative.com/rc/nBJCW8</a></li></ul><p>Cada alumno o alumna responde desde su propio dispositivo y el profesorado recibe las respuestas en tiempo real.</p></div></details>
 
 <details class="acc" open><summary>📎 Archivos de la práctica</summary><div>
 <div class="btns"><a class="btn o" href="socrative-test-gestion-de-emociones.pdf" target="_blank" rel="noopener">Test para imprimir (PDF)</a><a class="btn o" href="socrative-informe-clase.xlsx" download>Informe de clase (Excel)</a><a class="btn o" href="socrative-informe-alumno-1.pdf" target="_blank" rel="noopener">Informe individual del Alumno 1 (PDF)</a></div>
 </div></details>
+
+<details class="acc"><summary>📚 Bibliografía</summary><div><p>Black, P. y Wiliam, D. (1998). Assessment and classroom learning. <i>Assessment in Education: Principles, Policy &amp; Practice, 5</i>(1), 7–74. <a href="https://doi.org/10.1080/0969595980050102" target="_blank" rel="noopener">https://doi.org/10.1080/0969595980050102</a></p><p>Showbie Inc. (s. f.). <i>Socrative</i> [Aplicación web]. <a href="https://www.socrative.com/" target="_blank" rel="noopener">https://www.socrative.com/</a></p><p>Universidad Camilo José Cela. (s. f.). <i>U3. Modelos BYOD</i> [Material de la asignatura Tecnologías Aplicadas a las Didácticas Específicas]. Máster Universitario en Educación Secundaria.</p></div></details>
 
 <div class="pn"><a href="actividad-2.html">← Actividad 2</a><a href="actividad-4.html">Actividad 4 →</a></div>
 </div>
